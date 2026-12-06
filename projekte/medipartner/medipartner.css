@@ -713,3 +713,42 @@ body.lightbox-open {
 .timeline > li + li {
     margin-top: 0;
 }
+
+/* Store-Status je Build */
+.store {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin: -0.3rem 0 0.8rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+.store::before {
+    content: "";
+    width: 0.6rem;
+    height: 0.6rem;
+    border-radius: 50%;
+}
+
+.store--live {
+    color: var(--teal-dark);
+}
+
+.store--live::before {
+    background: var(--teal);
+}
+
+.store--test {
+    color: var(--ink-soft);
+    font-weight: 400;
+}
+
+.store--test::before {
+    border: 2px solid #9fb2c0;
+}
+
+.release-entry__status--live {
+    color: var(--teal-dark);
+    font-weight: 600;
+}
