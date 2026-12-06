@@ -1,0 +1,565 @@
+/* MediPartner – eigene Seitengestaltung (unabhängig von assets/site.css).
+   Farben aus der App: Petrol als Hauptfarbe, Marineblau für Text. */
+
+:root {
+    --ink: #17324d;
+    --ink-soft: #4a5f73;
+    --teal: #0e7c70;
+    --teal-dark: #0a5e55;
+    --mint: #e3f0ed;
+    --paper: #f6f9f8;
+    --line: #d5e2df;
+    --white: #ffffff;
+    --radius-s: 8px;
+    --radius-l: 20px;
+    --measure: 68ch;
+    font-size: 112.5%; /* 18px Grundschrift: gut lesbar, wie die App */
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.55;
+    color: var(--ink);
+    background: var(--paper);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--teal-dark);
+    text-underline-offset: 0.18em;
+}
+
+a:hover {
+    color: var(--teal);
+}
+
+:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+.wrap {
+    width: min(1120px, 100% - 2.5rem);
+    margin-inline: auto;
+}
+
+/* Kopfzeile */
+.topbar {
+    background: var(--white);
+    border-bottom: 1px solid var(--line);
+}
+
+.topbar .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 4rem;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--ink);
+    text-decoration: none;
+}
+
+.brand img {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+}
+
+.topnav {
+    display: flex;
+    gap: 1.4rem;
+    flex-wrap: wrap;
+    font-size: 0.9rem;
+}
+
+.topnav a {
+    color: var(--ink-soft);
+    text-decoration: none;
+}
+
+.topnav a:hover,
+.topnav a[aria-current="page"] {
+    color: var(--teal-dark);
+    text-decoration: underline;
+}
+
+/* Einstieg: das Handy steht auf derselben Fläche wie im Screenshot */
+.hero {
+    background: linear-gradient(180deg, #f2f5f8 0%, #dfeeed 100%);
+    overflow: hidden;
+}
+
+.hero .wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    align-items: center;
+    gap: 2rem;
+    padding-top: 3.5rem;
+}
+
+.hero__text {
+    padding-bottom: 3.5rem;
+}
+
+.hero h1 {
+    font-size: clamp(2.1rem, 4.4vw, 3.4rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin: 0 0 1.2rem;
+    max-width: 16ch;
+}
+
+.hero__lead {
+    font-size: 1.15rem;
+    color: var(--ink-soft);
+    max-width: 34rem;
+    margin: 0 0 2rem;
+}
+
+.hero__image {
+    align-self: end;
+    justify-self: center;
+    width: min(420px, 100%);
+    margin-bottom: -3px;
+}
+
+.hero__image img {
+    display: block;
+    width: 100%;
+    /* Bildränder weich ausblenden, damit nur das Handy sichtbar ist */
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 14%, #000 86%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 10%);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(to right, transparent 0, #000 14%, #000 86%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 10%);
+    mask-composite: intersect;
+}
+
+.cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.5rem;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3.2rem;
+    padding: 0 1.6rem;
+    border-radius: var(--radius-s);
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid var(--teal);
+}
+
+.btn--primary {
+    background: var(--teal);
+    color: var(--white);
+}
+
+.btn--primary:hover {
+    background: var(--teal-dark);
+    border-color: var(--teal-dark);
+    color: var(--white);
+}
+
+.cta-note {
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+    margin: 0;
+}
+
+/* Abschnitte */
+.section {
+    padding-block: 4.5rem;
+}
+
+.section--white {
+    background: var(--white);
+}
+
+.section h2 {
+    font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.6rem;
+}
+
+.section__intro {
+    color: var(--ink-soft);
+    max-width: 40rem;
+    margin: 0 0 2.5rem;
+}
+
+/* Funktionen: ruhige Liste in zwei Spalten statt Kachelwand */
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 3.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.features li {
+    border-top: 3px solid var(--teal);
+    padding-top: 1rem;
+}
+
+.features h3 {
+    font-size: 1.1rem;
+    margin: 0 0 0.35rem;
+}
+
+.features p {
+    margin: 0;
+    color: var(--ink-soft);
+}
+
+/* Bildergalerie */
+.screenshot-carousel-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.carousel-nav {
+    flex: 0 0 auto;
+    width: 48px;
+    height: 48px;
+    border: 2px solid var(--line);
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--teal-dark);
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 0 4px;
+}
+
+.carousel-nav:hover {
+    border-color: var(--teal);
+}
+
+.screenshot-carousel {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    gap: 1.25rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 0.5rem 0.25rem 1.25rem;
+    -webkit-overflow-scrolling: touch;
+}
+
+.screenshot-carousel figure {
+    flex: 0 0 auto;
+    width: min(260px, 70vw);
+    margin: 0;
+    scroll-snap-align: start;
+}
+
+.screenshot-thumb {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    line-height: 0;
+    border-radius: var(--radius-l);
+    overflow: hidden;
+    cursor: zoom-in;
+}
+
+.screenshot-carousel img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.screenshot-carousel figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Datenschutz-Band */
+.privacy {
+    background: var(--ink);
+    color: #e9f1f4;
+}
+
+.privacy h2 {
+    color: var(--white);
+}
+
+.privacy .section__intro {
+    color: #b9cad6;
+}
+
+.privacy-points {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem;
+    margin: 0 0 2.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+.privacy-points strong {
+    display: block;
+    color: var(--white);
+    font-size: 1.05rem;
+    margin-bottom: 0.3rem;
+}
+
+.privacy-points span {
+    color: #b9cad6;
+    font-size: 0.95rem;
+}
+
+.privacy a {
+    color: #8fe0d4;
+}
+
+/* Neu in 1.3.0 */
+.release {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 3rem;
+    align-items: start;
+}
+
+.release__list {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.release__list li + li {
+    margin-top: 0.5rem;
+}
+
+.release__list li::marker {
+    color: var(--teal);
+}
+
+/* Fußzeile */
+.footer {
+    border-top: 1px solid var(--line);
+    background: var(--white);
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+}
+
+.footer .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    padding-block: 2rem;
+}
+
+.footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+.footer p {
+    margin: 0;
+}
+
+/* Rechtstexte */
+.legal-page {
+    padding-block: 3rem 4rem;
+}
+
+.legal-page article {
+    max-width: var(--measure);
+}
+
+.legal-page h1 {
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.4rem;
+}
+
+.legal-page .stand {
+    color: var(--ink-soft);
+    margin: 0 0 2rem;
+}
+
+.legal-page h2 {
+    font-size: 1.3rem;
+    margin: 2.5rem 0 0.6rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--line);
+}
+
+.legal-page h3 {
+    font-size: 1.05rem;
+    margin: 1.6rem 0 0.4rem;
+}
+
+.legal-page li + li {
+    margin-top: 0.35rem;
+}
+
+.legal-page .summary {
+    background: var(--mint);
+    border-left: 4px solid var(--teal);
+    border-radius: 0 var(--radius-s) var(--radius-s) 0;
+    padding: 1rem 1.25rem;
+    margin: 0 0 1rem;
+}
+
+/* Lightbox (Großansicht) */
+body.lightbox-open {
+    overflow: hidden;
+}
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(16, 33, 50, 0.9);
+    align-items: center;
+    justify-content: center;
+    padding: 48px 56px 24px;
+}
+
+.lightbox.is-open {
+    display: flex;
+}
+
+.lightbox__content {
+    max-width: min(480px, 92vw);
+    max-height: 90vh;
+    text-align: center;
+}
+
+.lightbox__img {
+    max-width: 100%;
+    max-height: calc(90vh - 48px);
+    width: auto;
+    height: auto;
+    border-radius: var(--radius-l);
+}
+
+.lightbox__caption {
+    margin: 0.8rem 0 0;
+    color: var(--white);
+    font-weight: 600;
+}
+
+.lightbox__close,
+.lightbox__nav {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    border: 0;
+    background: rgba(255, 255, 255, 0.15);
+    color: var(--white);
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.lightbox__close {
+    top: 12px;
+    right: 16px;
+    border-radius: var(--radius-s);
+}
+
+.lightbox__nav {
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    padding-bottom: 4px;
+}
+
+.lightbox__close:hover,
+.lightbox__nav:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.lightbox__prev {
+    left: 12px;
+}
+
+.lightbox__next {
+    right: 12px;
+}
+
+/* Kleine Bildschirme */
+@media (max-width: 860px) {
+    .hero .wrap {
+        grid-template-columns: 1fr;
+        padding-top: 2.5rem;
+    }
+
+    .hero__text {
+        padding-bottom: 0;
+    }
+
+    .hero__image {
+        width: min(340px, 85%);
+    }
+
+    .features,
+    .release {
+        grid-template-columns: 1fr;
+    }
+
+    .privacy-points {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section {
+        padding-block: 3.25rem;
+    }
+}
+
+@media (max-width: 520px) {
+    .privacy-points {
+        grid-template-columns: 1fr;
+    }
+
+    .carousel-nav {
+        display: none;
+    }
+
+    .topnav {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto !important;
+    }
+}

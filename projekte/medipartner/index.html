@@ -3,202 +3,253 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="MediPartner – Hausapotheke, Pillenbox, Erinnerungen, Bestellliste und Arzttermine in einer Android-App. Daten bleiben auf deinem Handy.">
-    <title>MediPartner – Hausapotheke digital</title>
-    <link rel="stylesheet" href="../../assets/site.css">
+    <meta name="description" content="MediPartner ordnet Hausapotheke, Pillenbox, Erinnerungen und Arzttermine für die ganze Familie. Android-App, Daten bleiben auf deinem Handy.">
+    <title>MediPartner – Hausapotheke, Pillenbox und Termine für die Familie</title>
+    <link rel="icon" href="app-icon.png" type="image/png">
+    <link rel="stylesheet" href="medipartner.css">
     <script src="../../assets/screenshot-gallery.js" defer></script>
 </head>
 <body>
-<div class="page page--showcase">
-    <nav class="breadcrumb">
-        <a href="../../projekte.html">← Alle Projekte</a>
-    </nav>
 
-    <div class="header">
-        <h1>MediPartner</h1>
-        <p>Dein Medizinschrank Organizer – Hausapotheke, Pillenbox &amp; Termine</p>
+<header class="topbar">
+    <div class="wrap">
+        <a class="brand" href="index.html">
+            <img src="app-icon.png" width="36" height="36" alt="">
+            MediPartner
+        </a>
+        <nav class="topnav" aria-label="Seitennavigation">
+            <a href="#funktionen">Funktionen</a>
+            <a href="#bilder">Bilder</a>
+            <a href="#daten">Deine Daten</a>
+            <a href="#neu">Neu in 1.3</a>
+        </nav>
     </div>
+</header>
 
-    <article class="project-card project-card--intro">
-        <p>
-            MediPartner hilft dir, Medikamente, Vorräte, Pillenbox-Befüllung, Erinnerungen,
-            Bestellliste, Medikationsplan und Arzttermine übersichtlich zu verwalten – für dich
-            und deine Familie, gespeichert auf deinem Android-Handy.
-        </p>
-        <p class="project-card__meta">Android · Version 1.3.0 · DeDix Dennis Dittmann</p>
-        <div class="project-card__actions">
-            <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.medvitrine" target="_blank" rel="noopener">Google Play</a>
-            <div class="project-card__actions-row">
-                <a class="btn btn--secondary" href="datenschutz.html">Datenschutz</a>
-                <a class="btn btn--secondary" href="impressum.html">Impressum</a>
+<main>
+    <section class="hero">
+        <div class="wrap">
+            <div class="hero__text">
+                <h1>Die Hausapotheke der Familie, geordnet auf dem Handy.</h1>
+                <p class="hero__lead">
+                    MediPartner zeigt dir, was heute in die Pillenbox gehört, welche Packung bald
+                    leer ist und wann der nächste Arzttermin ansteht – für dich und die Menschen,
+                    um die du dich kümmerst.
+                </p>
+                <div class="cta-row">
+                    <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.medvitrine" target="_blank" rel="noopener">Bei Google Play laden</a>
+                    <p class="cta-note">Kostenlos für Android.<br>PRO-Funktionen optional.</p>
+                </div>
             </div>
-        </div>
-    </article>
-
-    <section class="screenshots-section" aria-labelledby="screenshots-heading">
-        <h2 id="screenshots-heading">Einblicke in die App</h2>
-        <p class="lead">Pfeile zum Scrollen · Klick öffnet die Großansicht im Fenster.</p>
-
-        <div class="screenshot-carousel-wrap">
-            <button type="button" class="carousel-nav carousel-nav--prev" data-carousel-prev aria-label="Screenshots nach links">
-                ‹
-            </button>
-
-            <div class="screenshot-carousel" data-screenshot-carousel tabindex="0">
-                <figure>
-                    <button type="button" class="screenshot-thumb" data-screenshot-open
-                        data-full="screenshots/web_01_home.png"
-                        data-caption="Start – alles auf einen Blick"
-                        data-alt="Startbildschirm mit nächstem Pillenbox-Fach, Termin und Hinweis auf knappe Medikamente">
-                        <img src="screenshots/web_01_home.png" width="520" height="980" alt="" loading="lazy" decoding="async">
-                    </button>
-                    <figcaption>Start – alles auf einen Blick</figcaption>
-                </figure>
-                <figure>
-                    <button type="button" class="screenshot-thumb" data-screenshot-open
-                        data-full="screenshots/web_02_dosierer.png"
-                        data-caption="Pillenbox befüllen"
-                        data-alt="Dosierer – Befüllung der Pillenbox">
-                        <img src="screenshots/web_02_dosierer.png" width="520" height="980" alt="" loading="lazy" decoding="async">
-                    </button>
-                    <figcaption>Pillenbox befüllen</figcaption>
-                </figure>
-                <figure>
-                    <button type="button" class="screenshot-thumb" data-screenshot-open
-                        data-full="screenshots/web_03_pen_pflaster.png"
-                        data-caption="Pen, Pflaster &amp; Tropfen"
-                        data-alt="Medikamente außerhalb der Pillenbox mit eigener Erinnerung">
-                        <img src="screenshots/web_03_pen_pflaster.png" width="520" height="980" alt="" loading="lazy" decoding="async">
-                    </button>
-                    <figcaption>Pen, Pflaster &amp; Tropfen</figcaption>
-                </figure>
-                <figure>
-                    <button type="button" class="screenshot-thumb" data-screenshot-open
-                        data-full="screenshots/web_04_inventar.png"
-                        data-caption="Hausapotheke"
-                        data-alt="Inventar – Liste der Medikamente">
-                        <img src="screenshots/web_04_inventar.png" width="520" height="980" alt="" loading="lazy" decoding="async">
-                    </button>
-                    <figcaption>Hausapotheke</figcaption>
-                </figure>
-                <figure>
-                    <button type="button" class="screenshot-thumb" data-screenshot-open
-                        data-full="screenshots/web_05_inventar_detail.png"
-                        data-caption="Medikament im Detail"
-                        data-alt="Inventar – Haltbarkeit und Chargen">
-                        <img src="screenshots/web_05_inventar_detail.png" width="520" height="980" alt="" loading="lazy" decoding="async">
-                    </button>
-                    <figcaption>Medikament im Detail</figcaption>
-                </figure>
-                <figure>
-                    <button type="button" class="screenshot-thumb" data-screenshot-open
-                        data-full="screenshots/web_06_bestellliste.png"
-                        data-caption="Bestellliste"
-                        data-alt="Bestellliste für den Nachkauf">
-                        <img src="screenshots/web_06_bestellliste.png" width="520" height="980" alt="" loading="lazy" decoding="async">
-                    </button>
-                    <figcaption>Bestellliste</figcaption>
-                </figure>
-                <figure>
-                    <button type="button" class="screenshot-thumb" data-screenshot-open
-                        data-full="screenshots/web_07_therapieplan.png"
-                        data-caption="Medikationsplan"
-                        data-alt="Therapieplan mit Einnahmezeiten">
-                        <img src="screenshots/web_07_therapieplan.png" width="520" height="980" alt="" loading="lazy" decoding="async">
-                    </button>
-                    <figcaption>Medikationsplan</figcaption>
-                </figure>
-                <figure>
-                    <button type="button" class="screenshot-thumb" data-screenshot-open
-                        data-full="screenshots/web_08_termine.png"
-                        data-caption="Arzttermine"
-                        data-alt="Termine – Kalenderansicht">
-                        <img src="screenshots/web_08_termine.png" width="520" height="980" alt="" loading="lazy" decoding="async">
-                    </button>
-                    <figcaption>Arzttermine</figcaption>
-                </figure>
-                <figure>
-                    <button type="button" class="screenshot-thumb" data-screenshot-open
-                        data-full="screenshots/web_09_erinnerung.png"
-                        data-caption="Erinnerung mit „Genommen“ und „Später“"
-                        data-alt="Benachrichtigungen mit den Knöpfen Genommen und Später">
-                        <img src="screenshots/web_09_erinnerung.png" width="520" height="980" alt="" loading="lazy" decoding="async">
-                    </button>
-                    <figcaption>Erinnerungen</figcaption>
-                </figure>
-                <figure>
-                    <button type="button" class="screenshot-thumb" data-screenshot-open
-                        data-full="screenshots/web_10_barrierefreiheit.png"
-                        data-caption="Schriftgröße &amp; hoher Kontrast"
-                        data-alt="Einstellungen für Schriftgröße und hohen Kontrast">
-                        <img src="screenshots/web_10_barrierefreiheit.png" width="520" height="980" alt="" loading="lazy" decoding="async">
-                    </button>
-                    <figcaption>Schriftgröße &amp; Kontrast</figcaption>
-                </figure>
-                <figure>
-                    <button type="button" class="screenshot-thumb" data-screenshot-open
-                        data-full="screenshots/web_11_grosse_schrift.png"
-                        data-caption="Sehr große Schrift"
-                        data-alt="Startbildschirm mit sehr großer Schrift">
-                        <img src="screenshots/web_11_grosse_schrift.png" width="520" height="980" alt="" loading="lazy" decoding="async">
-                    </button>
-                    <figcaption>Sehr große Schrift</figcaption>
-                </figure>
+            <div class="hero__image">
+                <img src="screenshots/web_01_home.png" width="520" height="980"
+                     alt="Startbildschirm von MediPartner: nächstes Pillenbox-Fach um 8 Uhr, ein Arzttermin und der Hinweis, dass zwei Medikamente knapp werden">
             </div>
-
-            <button type="button" class="carousel-nav carousel-nav--next" data-carousel-next aria-label="Screenshots nach rechts">
-                ›
-            </button>
         </div>
     </section>
 
-    <section class="feature-grid" aria-label="Funktionen">
-        <article class="project-card">
-            <h2>Neu in Version 1.3.0</h2>
-            <ul>
-                <li>Schrift bis sehr groß, hoher Kontrast, TalkBack</li>
-                <li>Pen, Pflaster und Tropfen mit eigener Erinnerung und Rhythmus</li>
+    <section class="section section--white" id="funktionen" aria-labelledby="funktionen-titel">
+        <div class="wrap">
+            <h2 id="funktionen-titel">Alles, was sonst auf Zetteln steht</h2>
+            <p class="section__intro">
+                Medikationsplan, Vorrat und Termine an einem Ort. Packungen erfasst du per Kamera-Scan,
+                den Rest trägst du einmal ein.
+            </p>
+            <ul class="features">
+                <li>
+                    <h3>Hausapotheke</h3>
+                    <p>Bestände, Chargen und Haltbarkeit im Blick. Abgelaufenes findest du sofort, Packungen erfasst du per Scan.</p>
+                </li>
+                <li>
+                    <h3>Pillenbox befüllen</h3>
+                    <p>Die App rechnet aus, was für die nächsten Wochen in die Box gehört, und warnt, wenn der Vorrat nicht reicht.</p>
+                </li>
+                <li>
+                    <h3>Pen, Pflaster und Tropfen</h3>
+                    <p>Was nicht in die Pillenbox passt, bekommt eine eigene Erinnerung mit Tag, Rhythmus und Uhrzeit.</p>
+                </li>
+                <li>
+                    <h3>Erinnerungen</h3>
+                    <p>Tippe direkt in der Benachrichtigung auf „Genommen“ oder „Später“. Die App muss dafür nicht geöffnet werden.</p>
+                </li>
+                <li>
+                    <h3>Bestellliste und Termine</h3>
+                    <p>Nachkauf per WhatsApp oder E-Mail an Apotheke oder Praxis schicken, Arzttermine mit Erinnerung planen.</p>
+                </li>
+                <li>
+                    <h3>Gut lesbar</h3>
+                    <p>Schrift bis sehr groß, hoher Kontrast und Unterstützung für TalkBack.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section" id="bilder" aria-labelledby="bilder-titel">
+        <div class="wrap">
+            <h2 id="bilder-titel">So sieht die App aus</h2>
+            <p class="section__intro">Zum Vergrößern auf ein Bild tippen.</p>
+
+            <div class="screenshot-carousel-wrap">
+                <button type="button" class="carousel-nav carousel-nav--prev" data-carousel-prev aria-label="Bilder nach links">‹</button>
+
+                <div class="screenshot-carousel" data-screenshot-carousel tabindex="0" aria-label="Bilder aus der App">
+                    <figure>
+                        <button type="button" class="screenshot-thumb" data-screenshot-open
+                            data-full="screenshots/web_02_dosierer.png"
+                            data-caption="Pillenbox befüllen"
+                            data-alt="Pillenbox befüllen für zwei Wochen, mit Warnung bei zu wenig Vorrat">
+                            <img src="screenshots/web_02_dosierer.png" width="520" height="980" alt="Pillenbox befüllen" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Pillenbox befüllen</figcaption>
+                    </figure>
+                    <figure>
+                        <button type="button" class="screenshot-thumb" data-screenshot-open
+                            data-full="screenshots/web_03_pen_pflaster.png"
+                            data-caption="Pen, Pflaster und Tropfen"
+                            data-alt="Liste der Medikamente außerhalb der Pillenbox mit eigener Erinnerung">
+                            <img src="screenshots/web_03_pen_pflaster.png" width="520" height="980" alt="Pen, Pflaster und Tropfen" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Pen, Pflaster und Tropfen</figcaption>
+                    </figure>
+                    <figure>
+                        <button type="button" class="screenshot-thumb" data-screenshot-open
+                            data-full="screenshots/web_09_erinnerung.png"
+                            data-caption="Erinnerungen mit „Genommen“ und „Später“"
+                            data-alt="Drei Benachrichtigungen mit den Knöpfen Genommen und Später">
+                            <img src="screenshots/web_09_erinnerung.png" width="520" height="980" alt="Erinnerungen" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Erinnerungen</figcaption>
+                    </figure>
+                    <figure>
+                        <button type="button" class="screenshot-thumb" data-screenshot-open
+                            data-full="screenshots/web_04_inventar.png"
+                            data-caption="Hausapotheke"
+                            data-alt="Hausapotheke mit Liste der Medikamente">
+                            <img src="screenshots/web_04_inventar.png" width="520" height="980" alt="Hausapotheke" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Hausapotheke</figcaption>
+                    </figure>
+                    <figure>
+                        <button type="button" class="screenshot-thumb" data-screenshot-open
+                            data-full="screenshots/web_05_inventar_detail.png"
+                            data-caption="Medikament im Detail"
+                            data-alt="Detailansicht mit Haltbarkeit und Chargen">
+                            <img src="screenshots/web_05_inventar_detail.png" width="520" height="980" alt="Medikament im Detail" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Medikament im Detail</figcaption>
+                    </figure>
+                    <figure>
+                        <button type="button" class="screenshot-thumb" data-screenshot-open
+                            data-full="screenshots/web_06_bestellliste.png"
+                            data-caption="Bestellliste"
+                            data-alt="Bestellliste für den Nachkauf">
+                            <img src="screenshots/web_06_bestellliste.png" width="520" height="980" alt="Bestellliste" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Bestellliste</figcaption>
+                    </figure>
+                    <figure>
+                        <button type="button" class="screenshot-thumb" data-screenshot-open
+                            data-full="screenshots/web_07_therapieplan.png"
+                            data-caption="Medikationsplan"
+                            data-alt="Medikationsplan mit Einnahmezeiten">
+                            <img src="screenshots/web_07_therapieplan.png" width="520" height="980" alt="Medikationsplan" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Medikationsplan</figcaption>
+                    </figure>
+                    <figure>
+                        <button type="button" class="screenshot-thumb" data-screenshot-open
+                            data-full="screenshots/web_08_termine.png"
+                            data-caption="Arzttermine"
+                            data-alt="Arzttermine in der Kalenderansicht">
+                            <img src="screenshots/web_08_termine.png" width="520" height="980" alt="Arzttermine" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Arzttermine</figcaption>
+                    </figure>
+                    <figure>
+                        <button type="button" class="screenshot-thumb" data-screenshot-open
+                            data-full="screenshots/web_10_barrierefreiheit.png"
+                            data-caption="Schriftgröße und hoher Kontrast"
+                            data-alt="Einstellungen für Schriftgröße und hohen Kontrast">
+                            <img src="screenshots/web_10_barrierefreiheit.png" width="520" height="980" alt="Schriftgröße und Kontrast" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Schriftgröße und Kontrast</figcaption>
+                    </figure>
+                    <figure>
+                        <button type="button" class="screenshot-thumb" data-screenshot-open
+                            data-full="screenshots/web_11_grosse_schrift.png"
+                            data-caption="Startseite mit sehr großer Schrift"
+                            data-alt="Startbildschirm mit sehr großer Schrift">
+                            <img src="screenshots/web_11_grosse_schrift.png" width="520" height="980" alt="Sehr große Schrift" loading="lazy" decoding="async">
+                        </button>
+                        <figcaption>Sehr große Schrift</figcaption>
+                    </figure>
+                </div>
+
+                <button type="button" class="carousel-nav carousel-nav--next" data-carousel-next aria-label="Bilder nach rechts">›</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section privacy" id="daten" aria-labelledby="daten-titel">
+        <div class="wrap">
+            <h2 id="daten-titel">Deine Daten bleiben auf deinem Handy</h2>
+            <p class="section__intro">
+                Gesundheitsdaten gehören nicht in fremde Hände. Deshalb gibt es bei MediPartner keine eigene Cloud und kein Konto.
+            </p>
+            <ul class="privacy-points">
+                <li>
+                    <strong>Kein Konto</strong>
+                    <span>Du musst dich nirgends anmelden.</span>
+                </li>
+                <li>
+                    <strong>Keine Werbung, kein Tracking</strong>
+                    <span>Keine Werbe-IDs und keine Analyse-Dienste.</span>
+                </li>
+                <li>
+                    <strong>Verschlüsselt</strong>
+                    <span>Backups und Sync-Dateien sind mit Passwort bzw. Code geschützt.</span>
+                </li>
+                <li>
+                    <strong>Nur die Packungsnummer</strong>
+                    <span>Online wird nur die PZN abgefragt, um Produktdaten zu laden.</span>
+                </li>
+            </ul>
+            <p><a href="datenschutz.html">Datenschutzerklärung lesen</a></p>
+        </div>
+    </section>
+
+    <section class="section section--white" id="neu" aria-labelledby="neu-titel">
+        <div class="wrap release">
+            <div>
+                <h2 id="neu-titel">Neu in Version 1.3</h2>
+                <p class="section__intro">Das bisher größte Update von MediPartner.</p>
+            </div>
+            <ul class="release__list">
+                <li>Schrift bis sehr groß, hoher Kontrast und TalkBack</li>
+                <li>Eigene Erinnerungen für Pen, Pflaster und Tropfen</li>
                 <li>„Genommen“ und „Später“ direkt in der Benachrichtigung</li>
-                <li>Geräte-Sync per verschlüsselter Datei, Kopplung per Code oder QR</li>
-                <li>Backups mit Passwort verschlüsselt, direkt aus WhatsApp, E-Mail oder Dateien öffnen</li>
-                <li>Hilfe &amp; Anleitung in der App</li>
+                <li>Zwei Handys abgleichen: verschlüsselte Datei, gekoppelt per Code oder QR</li>
+                <li>Backups mit Passwort, direkt aus WhatsApp, E-Mail oder Dateien öffnen</li>
+                <li>Hilfe und Anleitung in der App</li>
                 <li>Hausapotheke sortieren, Abgelaufenes entsorgen, Krankenhaus-Modus</li>
             </ul>
-        </article>
-        <article class="project-card">
-            <h2>Was MediPartner kann</h2>
-            <ul>
-                <li>Hausapotheke mit Beständen, Chargen und Haltbarkeit, Packung per Scan erfassen</li>
-                <li>Pillenbox wochenweise befüllen, mit Bedarf und Reichweite</li>
-                <li>Medikationsplan anlegen oder einscannen</li>
-                <li>Bestellliste per WhatsApp oder E-Mail teilen</li>
-                <li>Arzttermine mit Erinnerung</li>
-                <li>Profile für die ganze Familie</li>
-                <li>Optional PRO für erweiterte Funktionen</li>
-            </ul>
-        </article>
-        <article class="project-card">
-            <h2>Deine Daten bleiben bei dir</h2>
-            <ul>
-                <li>Profile, Pläne und Vorrat liegen auf deinem Handy</li>
-                <li>Kein Konto, keine Werbung, kein Tracking</li>
-                <li>Backups und Sync-Dateien sind verschlüsselt</li>
-                <li>Online wird nur die Packungsnummer (PZN) für Produktdaten abgefragt</li>
-            </ul>
-            <p><a href="datenschutz.html">Zur Datenschutzerklärung</a></p>
-        </article>
+        </div>
     </section>
+</main>
 
-    <p class="disclaimer">
-        MediPartner ist ein Organisationshelfer und ersetzt keine ärztliche oder pharmazeutische Beratung.
-    </p>
+<footer class="footer">
+    <div class="wrap">
+        <p>&copy; 2026 DeDix Dennis Dittmann. MediPartner ersetzt keine ärztliche oder pharmazeutische Beratung.</p>
+        <nav aria-label="Rechtliches">
+            <a href="datenschutz.html">Datenschutz</a>
+            <a href="impressum.html">Impressum</a>
+            <a href="../../kontakt.html">Kontakt</a>
+            <a href="../../projekte.html">Weitere Projekte</a>
+        </nav>
+    </div>
+</footer>
 
-    <footer class="site-footer">
-        &copy; Dennis Dittmann · <a href="../../kontakt.html">Kontakt</a>
-    </footer>
-</div>
-
-<div class="lightbox" data-screenshot-lightbox hidden role="dialog" aria-modal="true" aria-label="Screenshot vergrößert">
+<div class="lightbox" data-screenshot-lightbox hidden role="dialog" aria-modal="true" aria-label="Bild vergrößert">
     <button type="button" class="lightbox__close" aria-label="Schließen">×</button>
     <button type="button" class="lightbox__nav lightbox__prev" aria-label="Vorheriges Bild">‹</button>
     <button type="button" class="lightbox__nav lightbox__next" aria-label="Nächstes Bild">›</button>
